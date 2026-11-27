@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact at Sunrise Café. Fresh coffee, baked goods, and a welcoming place to gather.">
+  <title>Sunrise Café | Contact</title>
+  <link rel="stylesheet" href="sunrise_cafe_styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Contact Sunrise Café</h1>
+    <p>Questions, feedback, or catering inquiries? Send us a message.</p>
+  </header>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>\n      <li><a href="products.html">Menu</a></li>\n      <li><a href="about.html">About</a></li>\n      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section>
+      <h2>Send a message</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Contact information</legend>
+          <label for="name">Full name:</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+          <label for="email">Email address:</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <label for="topic">Message topic:</label>
+          <select id="topic" name="topic" required>
+            <option value="">Choose a topic</option>
+            <option value="menu">Menu question</option>
+            <option value="catering">Catering</option>
+            <option value="feedback">Feedback</option>
+            <option value="other">Other</option>
+          </select>
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button type="submit">Submit message</button>
+        </fieldset>
+      </form>
+      <p><strong>Form note:</strong> This HTML form is a structural example. A server or form service is needed to process submissions.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Sunrise Café. All rights reserved.</p>
+  </footer>
+</body>
+</html>
