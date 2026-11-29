@@ -12,18 +12,20 @@ function setupFavorites() {
     favoriteMessage.id = "favorite-message";
     favoriteMessage.setAttribute("aria-live", "polite");
     document.querySelector("main").prepend(favoriteMessage);
-
-    function updateFavoriteMessage() {
+     function updateFavoriteMessage() {
         savedFavorite = localStorage.getItem("sunriseFavorite");
 
         favoriteMessage.textContent = savedFavorite
             ? "Your saved favorite: " + savedFavorite
             : "You have not saved a favorite yet.";
-    }
+     } 
+    updateFavoriteMessage();
 
- document.querySelectorAll(".favorite-button").forEach(function(button) {
+    document.querySelectorAll(".favorite-button").forEach(function(button) {
     const itemName = button.dataset.item;
-
+    if (itemName === savedFavorite) {
+    button.textContent = "Saved!";
+}
     button.addEventListener("click", function() {
         localStorage.setItem("sunriseFavorite", itemName);
         updateFavoriteMessage();
