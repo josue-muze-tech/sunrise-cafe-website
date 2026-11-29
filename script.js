@@ -21,25 +21,16 @@ function setupFavorites() {
             : "You have not saved a favorite yet.";
     }
 
-    menuItems.forEach(function(item) {
-        const itemName = item.textContent.split("—")[0].trim();
+ document.querySelectorAll(".favorite-button").forEach(function(button) {
+    const itemName = button.dataset.item;
 
-        const button = document.createElement("button");
-        button.type = "button";
-        button.textContent = "Save as Favorite";
-
-        button.addEventListener("click", function() {
-            localStorage.setItem("sunriseFavorite", itemName);
-            updateFavoriteMessage();
-
-            button.textContent = "Saved!";
-        });
-
-        item.appendChild(document.createElement("br"));
-        item.appendChild(button);
-    });
-
-    updateFavoriteMessage();
+    button.addEventListener("click", function() {
+        localStorage.setItem("sunriseFavorite", itemName);
+        updateFavoriteMessage();
+        button.textContent = "Saved!";
+}); 
+});
+     updateFavoriteMessage();
 }
 
 // 2. Validate the contact form
