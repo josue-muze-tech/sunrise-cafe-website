@@ -1,4 +1,4 @@
-script.js// Sunrise Café - Touchstone 4 JavaScript
+// Sunrise Café - Touchstone 4 JavaScript
 
 // 1. Save and display a customer's favorite menu item
 function setupFavorites() {
