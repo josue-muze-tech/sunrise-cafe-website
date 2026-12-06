@@ -20,7 +20,7 @@
   <main>
     <section>
       <h2>Send a message</h2>
-      <form action="#" method="post">
+      <form onsubmit="event.preventDefault(); alert('Thank you for contacting Sunrise Café! Your message has been received.'); this.reset();">
         <fieldset>
           <legend>Contact information</legend>
           <label for="name">Full name:</label>
